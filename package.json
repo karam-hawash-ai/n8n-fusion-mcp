@@ -1,0 +1,22 @@
+{
+  "name": "n8n-fusion-mcp",
+  "version": "1.1.0",
+  "description": "One stdio MCP server that fuses the community n8n-mcp authoring backend with your n8n instance's own MCP server into a single de-duplicated toolset.",
+  "main": "n8n-fusion-mcp.mjs",
+  "type": "commonjs",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "start": "node n8n-fusion-mcp.mjs",
+    "smoke": "node selftest.mjs --offline",
+    "test": "node selftest.mjs"
+  },
+  "keywords": ["mcp", "model-context-protocol", "n8n", "claude-code", "aggregator"],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "n8n-mcp": "2.103.1"
+  }
+}
